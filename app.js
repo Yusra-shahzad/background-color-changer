@@ -1,12 +1,12 @@
-function getRandomColor(){
-    let letters = '0123456789ABCDEF';
-    let colors = '#';
-    for(let i = 0; i<6; i++){
-        colors += letters[Math.floor(Math.random() * letters.length)];
+function getRandomColor() {
+    let letters = "0123456789ABCDEF";
+    let color = "#";
+    for (let i = 0; i < 6; i++) {
+        color += letters[Math.floor(Math.random() * 16)];
     }
-    return colors;
+    return color;
 }
-document.getElementById('change').addEventListener('click' , ()=>{
-    let colorChanger = getRandomColor();
-    document.body.style.backgroundColor = colorChanger;
-})
+document.getElementById("changeColorBtn").addEventListener("click", () => {
+    const newColor = getRandomColor();
+    document.body.style.backgroundColor = newColor;
+});
